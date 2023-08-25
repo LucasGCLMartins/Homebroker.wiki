@@ -9,5 +9,5 @@
 | Não Funcional | Resposta rápida a ações do usuário                    |                         |
 | Não Funcional | Dados atualizados em tempo real                       |                         |
 | Não Funcional | Interface intuitiva e de fácil navegação              |                         |
-| Não Funcional | Suporte a diferentes dispositivos e tamanhos de tela |                         |
+| Não Funcional | Design responsivel |                         |
 | Não Funcional | Segurança de dados e informações dos usuários         |                         |
